@@ -8,6 +8,7 @@
 ![Dual LLM](https://img.shields.io/badge/施工團隊-1_位人類總監工_%2B_2_個_LLM-fbbf24?style=flat-square)
 
 ---
+<img width="2560" height="1424" alt="mutianyu_diorama_1798436232250" src="https://github.com/user-attachments/assets/8c039419-061a-4d22-9e4c-fca789b35728" />
 
 ## 📜 緣起：小品怡情，不跟 Token 過不去
 
